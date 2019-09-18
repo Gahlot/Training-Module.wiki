@@ -1,2 +1,2 @@
-- [Swift 5.1](http://git.finoit.com/iOSTraining/training-module-swift/raw/master/books/TheSwiftProgrammingLanguageSwift51.epub)
-- [Advanced Swift (for self-study only)](http://git.finoit.com/iOSTraining/training-module-swift/raw/master/books/Advanced-Swift-Nov-2017.pdf)
+- [Swift 5.1](https://github.com/Gahlot/IOS-Training/raw/master/books/TheSwiftProgrammingLanguageSwift51.epub)
+- [Advanced Swift (for self-study only)](https://github.com/Gahlot/IOS-Training/raw/master/books/Advanced-Swift-Nov-2017.pdf)
