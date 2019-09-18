@@ -1,4 +1,4 @@
-![](https://gitlab.com/Gahlot1995/ios-training-module/raw/master/Images/TRAINING-FOR-IOS.jpg)
+![](https://github.com/Gahlot/Training-Module/raw/master/Images/TRAINING-FOR-IOS.jpg)
 
 ## Basic Tools
 1. [macOS](https://en.wikipedia.org/wiki/MacOS)
