@@ -1,0 +1,4 @@
+- [Alamofire Github](https://github.com/Alamofire/Alamofire)
+- [SwiftyJSON Github](https://github.com/SwiftyJSON/SwiftyJSON)
+- [Raywenderlich Alamofire Tutorial](https://www.raywenderlich.com/147086/alamofire-tutorial-getting-started-2)
+- [Alamofire + SwiftyJSON Tutorials](http://ashishkakkad.com/2015/10/how-to-use-alamofire-and-swiftyjson-with-swift/)
